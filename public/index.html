@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trainer Management System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Trainer Management System</h1>
+        
+        <div class="button-group">
+            <button id="addTrainerBtn">Add Trainer</button>
+            <button id="viewTrainersBtn">View All Trainers</button>
+            <button id="removeTrainerBtn">Remove Trainer</button>
+            <button id="searchTrainerBtn">Search Trainer</button>
+            <button id="getTrainersBySubjectBtn">Get Trainers by Subject</button>
+        </div>
+
+        <h1>Subject Management</h1>
+        <div class="button-group">
+            <button id="addSubjectBtn">Add Subject</button>
+            <button id="viewSubjectsBtn">View All Subjects</button>
+            <button id="subjectsWithTrainersBtn">Subjects with Trainers</button>
+        </div>
+
+        <div id="formContainer" style="display: none;">
+            <h2>Add Trainer</h2>
+            <form id="userForm">
+                <input type="text" name="name" placeholder="Name" required>
+                <input type="email" name="email" placeholder="Email" required>
+                <input type="text" name="address" placeholder="Address" required>
+                <input type="text" name="subject" placeholder="Subject" required>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+
+        <div id="subjectFormContainer" style="display: none;">
+            <h2>Add Subject</h2>
+            <form id="subjectForm">
+                <input type="text" name="name" placeholder="Subject Name" required>
+                <button type="submit">Add Subject</button>
+            </form>
+        </div>
+
+        <div id="trainersList" style="display: none;">
+            <h2>All Trainers</h2>
+            <ul id="trainers"></ul>
+        </div>
+
+        <div id="removeTrainerContainer" style="display: none;">
+            <h2>Remove Trainer</h2>
+        <form id="removeTrainerForm">
+                <input type="number" name="id" placeholder="Trainer ID" required>
+                <button type="submit">Remove</button>
+            </form>
+        </div>
+
+        <div id="searchTrainerContainer" style="display: none;">
+            <h2>Search Trainer</h2>
+            <form id="searchTrainerForm">
+                <input type="number" name="id" placeholder="Trainer ID" required>
+                <button type="submit">Search</button>
+            </form>
+            <div id="searchResult"></div>
+        </div>
+
+        <div id="getTrainersBySubjectContainer" style="display: none;">
+            <h2>Get Trainers by Subject</h2>
+            <form id="getTrainersBySubjectForm">
+                <input type="text" name="subject" placeholder="Subject" required>
+                <button type="submit">Search</button>
+            </form>
+            <ul id="subjectResult"></ul>
+        </div>
+
+        <div id="viewSubjectsContainer" style="display: none;">
+            <h2>All Subjects</h2>
+            <ul id="subjects"></ul>
+        </div>
+
+        <div id="subjectsWithTrainersContainer" style="display: none;">
+            <h2>Subjects with Trainers</h2>
+            <ul id="subjectsWithTrainers"></ul>
+        </div>
+    </div>
+</body>
+</html>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
